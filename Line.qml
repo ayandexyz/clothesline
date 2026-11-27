@@ -59,7 +59,6 @@ PanelWindow {
     return Math.atan(slope) * 180 / Math.PI
   }
 
-  visible: !remapGuard.remapping
   color: "transparent"
   WlrLayershell.namespace: "clothesline"
   WlrLayershell.layer: WlrLayer.Top
@@ -81,10 +80,6 @@ PanelWindow {
     Region { item: itemMenu.visible ? menuCard : null }
   }
 
-  ScreenMoveRemap {
-    id: remapGuard
-    window: window
-  }
 
   // What Escape and a click outside both do: close the menu, let a held
   // line go.
